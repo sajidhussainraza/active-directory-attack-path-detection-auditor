@@ -1,0 +1,50 @@
+Active Directory Attack Path Detection Auditor
+==============================================
+Organization: Example Organization
+Score: 48.5/100  Grade: D  Verdict: UNGUARDED
+Items assessed: 3  Findings: 12
+
+Item scores:
+  - detection-program-1: 46.0/100 (critical)
+  - detection-program-2: 54.0/100 (high)
+  - detection-program-3: 46.0/100 (medium)
+
+Findings (most severe first):
+[CRITICAL] detection-program-1: Kerberoasting not detected
+  Service-ticket requests enable offline cracking.
+  Fix: Detect anomalous TGS requests for service accounts.
+[CRITICAL] detection-program-2: DCSync not alerted
+  Replication rights abuse steals every hash.
+  Fix: Alert on directory replication from non-DC hosts.
+[CRITICAL] detection-program-3: Kerberoasting not detected
+  Service-ticket requests enable offline cracking.
+  Fix: Detect anomalous TGS requests for service accounts.
+[HIGH] detection-program-1: ACL changes not monitored
+  ACL abuse grants quiet, durable control.
+  Fix: Monitor privileged ACL and group changes.
+[HIGH] detection-program-1: AS-REP roasting not detected
+  Pre-auth disabled accounts leak crackable material.
+  Fix: Detect AS-REP requests for such accounts.
+[HIGH] detection-program-2: Delegation abuse not checked
+  Unconstrained delegation impersonates anyone.
+  Fix: Audit delegation settings and ticket use.
+[HIGH] detection-program-3: ACL changes not monitored
+  ACL abuse grants quiet, durable control.
+  Fix: Monitor privileged ACL and group changes.
+[HIGH] detection-program-3: AS-REP roasting not detected
+  Pre-auth disabled accounts leak crackable material.
+  Fix: Detect AS-REP requests for such accounts.
+[MEDIUM] detection-program-1: Admin tiering not enforced
+  Flat admin access shortens every attack path.
+  Fix: Enforce tiered administration and PAWs.
+[MEDIUM] detection-program-2: Golden-ticket signals absent
+  Forged tickets bypass normal authentication logs.
+  Fix: Correlate ticket lifetime and encryption anomalies.
+[MEDIUM] detection-program-3: Admin tiering not enforced
+  Flat admin access shortens every attack path.
+  Fix: Enforce tiered administration and PAWs.
+[LOW] detection-program-2: Attack paths not reviewed
+  Unreviewed graphs hide shortest paths to DA.
+  Fix: Review AD attack paths quarterly with tooling.
+
+Note: declared-data audit only. Verify declarations against the live system before acting.

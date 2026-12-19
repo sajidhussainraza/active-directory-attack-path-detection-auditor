@@ -1,0 +1,41 @@
+{
+  "organization": "Example Organization",
+  "detection_programs": [
+    {
+      "id": "detection-program-1",
+      "criticality": "critical",
+      "kerberoasting_detected": false,
+      "dcsync_alerted": true,
+      "acl_changes_monitored": false,
+      "delegation_abuse_checked": true,
+      "asrep_roasting_detected": false,
+      "golden_ticket_signals": true,
+      "tiering_enforced": false,
+      "attack_paths_reviewed": true
+    },
+    {
+      "id": "detection-program-2",
+      "criticality": "high",
+      "kerberoasting_detected": true,
+      "dcsync_alerted": false,
+      "acl_changes_monitored": true,
+      "delegation_abuse_checked": false,
+      "asrep_roasting_detected": true,
+      "golden_ticket_signals": false,
+      "tiering_enforced": true,
+      "attack_paths_reviewed": false
+    },
+    {
+      "id": "detection-program-3",
+      "criticality": "medium",
+      "kerberoasting_detected": false,
+      "dcsync_alerted": true,
+      "acl_changes_monitored": false,
+      "delegation_abuse_checked": true,
+      "asrep_roasting_detected": false,
+      "golden_ticket_signals": true,
+      "tiering_enforced": false,
+      "attack_paths_reviewed": true
+    }
+  ]
+}

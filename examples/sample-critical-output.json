@@ -1,0 +1,221 @@
+{
+  "tool": "active-directory-attack-path-detection-auditor",
+  "version": "1.0.0",
+  "title": "Active Directory Attack Path Detection Auditor",
+  "organization": "Example Organization",
+  "score": 0.0,
+  "grade": "F",
+  "verdict": "CRITICAL",
+  "item_count": 3,
+  "details": [
+    {
+      "id": "detection-program-1",
+      "score": 0.0,
+      "label": "critical"
+    },
+    {
+      "id": "detection-program-2",
+      "score": 0.0,
+      "label": "high"
+    },
+    {
+      "id": "detection-program-3",
+      "score": 0.0,
+      "label": "medium"
+    }
+  ],
+  "findings": [
+    {
+      "severity": "critical",
+      "subject": "detection-program-1",
+      "id": "dcsync_alerted",
+      "title": "DCSync not alerted",
+      "detail": "Replication rights abuse steals every hash.",
+      "fix": "Alert on directory replication from non-DC hosts."
+    },
+    {
+      "severity": "critical",
+      "subject": "detection-program-1",
+      "id": "kerberoasting_detected",
+      "title": "Kerberoasting not detected",
+      "detail": "Service-ticket requests enable offline cracking.",
+      "fix": "Detect anomalous TGS requests for service accounts."
+    },
+    {
+      "severity": "critical",
+      "subject": "detection-program-2",
+      "id": "dcsync_alerted",
+      "title": "DCSync not alerted",
+      "detail": "Replication rights abuse steals every hash.",
+      "fix": "Alert on directory replication from non-DC hosts."
+    },
+    {
+      "severity": "critical",
+      "subject": "detection-program-2",
+      "id": "kerberoasting_detected",
+      "title": "Kerberoasting not detected",
+      "detail": "Service-ticket requests enable offline cracking.",
+      "fix": "Detect anomalous TGS requests for service accounts."
+    },
+    {
+      "severity": "critical",
+      "subject": "detection-program-3",
+      "id": "dcsync_alerted",
+      "title": "DCSync not alerted",
+      "detail": "Replication rights abuse steals every hash.",
+      "fix": "Alert on directory replication from non-DC hosts."
+    },
+    {
+      "severity": "critical",
+      "subject": "detection-program-3",
+      "id": "kerberoasting_detected",
+      "title": "Kerberoasting not detected",
+      "detail": "Service-ticket requests enable offline cracking.",
+      "fix": "Detect anomalous TGS requests for service accounts."
+    },
+    {
+      "severity": "high",
+      "subject": "detection-program-1",
+      "id": "acl_changes_monitored",
+      "title": "ACL changes not monitored",
+      "detail": "ACL abuse grants quiet, durable control.",
+      "fix": "Monitor privileged ACL and group changes."
+    },
+    {
+      "severity": "high",
+      "subject": "detection-program-1",
+      "id": "asrep_roasting_detected",
+      "title": "AS-REP roasting not detected",
+      "detail": "Pre-auth disabled accounts leak crackable material.",
+      "fix": "Detect AS-REP requests for such accounts."
+    },
+    {
+      "severity": "high",
+      "subject": "detection-program-1",
+      "id": "delegation_abuse_checked",
+      "title": "Delegation abuse not checked",
+      "detail": "Unconstrained delegation impersonates anyone.",
+      "fix": "Audit delegation settings and ticket use."
+    },
+    {
+      "severity": "high",
+      "subject": "detection-program-2",
+      "id": "acl_changes_monitored",
+      "title": "ACL changes not monitored",
+      "detail": "ACL abuse grants quiet, durable control.",
+      "fix": "Monitor privileged ACL and group changes."
+    },
+    {
+      "severity": "high",
+      "subject": "detection-program-2",
+      "id": "asrep_roasting_detected",
+      "title": "AS-REP roasting not detected",
+      "detail": "Pre-auth disabled accounts leak crackable material.",
+      "fix": "Detect AS-REP requests for such accounts."
+    },
+    {
+      "severity": "high",
+      "subject": "detection-program-2",
+      "id": "delegation_abuse_checked",
+      "title": "Delegation abuse not checked",
+      "detail": "Unconstrained delegation impersonates anyone.",
+      "fix": "Audit delegation settings and ticket use."
+    },
+    {
+      "severity": "high",
+      "subject": "detection-program-3",
+      "id": "acl_changes_monitored",
+      "title": "ACL changes not monitored",
+      "detail": "ACL abuse grants quiet, durable control.",
+      "fix": "Monitor privileged ACL and group changes."
+    },
+    {
+      "severity": "high",
+      "subject": "detection-program-3",
+      "id": "asrep_roasting_detected",
+      "title": "AS-REP roasting not detected",
+      "detail": "Pre-auth disabled accounts leak crackable material.",
+      "fix": "Detect AS-REP requests for such accounts."
+    },
+    {
+      "severity": "high",
+      "subject": "detection-program-3",
+      "id": "delegation_abuse_checked",
+      "title": "Delegation abuse not checked",
+      "detail": "Unconstrained delegation impersonates anyone.",
+      "fix": "Audit delegation settings and ticket use."
+    },
+    {
+      "severity": "medium",
+      "subject": "detection-program-1",
+      "id": "golden_ticket_signals",
+      "title": "Golden-ticket signals absent",
+      "detail": "Forged tickets bypass normal authentication logs.",
+      "fix": "Correlate ticket lifetime and encryption anomalies."
+    },
+    {
+      "severity": "medium",
+      "subject": "detection-program-1",
+      "id": "tiering_enforced",
+      "title": "Admin tiering not enforced",
+      "detail": "Flat admin access shortens every attack path.",
+      "fix": "Enforce tiered administration and PAWs."
+    },
+    {
+      "severity": "medium",
+      "subject": "detection-program-2",
+      "id": "golden_ticket_signals",
+      "title": "Golden-ticket signals absent",
+      "detail": "Forged tickets bypass normal authentication logs.",
+      "fix": "Correlate ticket lifetime and encryption anomalies."
+    },
+    {
+      "severity": "medium",
+      "subject": "detection-program-2",
+      "id": "tiering_enforced",
+      "title": "Admin tiering not enforced",
+      "detail": "Flat admin access shortens every attack path.",
+      "fix": "Enforce tiered administration and PAWs."
+    },
+    {
+      "severity": "medium",
+      "subject": "detection-program-3",
+      "id": "golden_ticket_signals",
+      "title": "Golden-ticket signals absent",
+      "detail": "Forged tickets bypass normal authentication logs.",
+      "fix": "Correlate ticket lifetime and encryption anomalies."
+    },
+    {
+      "severity": "medium",
+      "subject": "detection-program-3",
+      "id": "tiering_enforced",
+      "title": "Admin tiering not enforced",
+      "detail": "Flat admin access shortens every attack path.",
+      "fix": "Enforce tiered administration and PAWs."
+    },
+    {
+      "severity": "low",
+      "subject": "detection-program-1",
+      "id": "attack_paths_reviewed",
+      "title": "Attack paths not reviewed",
+      "detail": "Unreviewed graphs hide shortest paths to DA.",
+      "fix": "Review AD attack paths quarterly with tooling."
+    },
+    {
+      "severity": "low",
+      "subject": "detection-program-2",
+      "id": "attack_paths_reviewed",
+      "title": "Attack paths not reviewed",
+      "detail": "Unreviewed graphs hide shortest paths to DA.",
+      "fix": "Review AD attack paths quarterly with tooling."
+    },
+    {
+      "severity": "low",
+      "subject": "detection-program-3",
+      "id": "attack_paths_reviewed",
+      "title": "Attack paths not reviewed",
+      "detail": "Unreviewed graphs hide shortest paths to DA.",
+      "fix": "Review AD attack paths quarterly with tooling."
+    }
+  ]
+}

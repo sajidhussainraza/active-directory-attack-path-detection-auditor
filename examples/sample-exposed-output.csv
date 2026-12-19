@@ -1,0 +1,13 @@
+severity,subject,finding_id,title,detail,fix,score,grade,verdict
+critical,detection-program-1,kerberoasting_detected,Kerberoasting not detected,Service-ticket requests enable offline cracking.,Detect anomalous TGS requests for service accounts.,48.5,D,UNGUARDED
+critical,detection-program-2,dcsync_alerted,DCSync not alerted,Replication rights abuse steals every hash.,Alert on directory replication from non-DC hosts.,48.5,D,UNGUARDED
+critical,detection-program-3,kerberoasting_detected,Kerberoasting not detected,Service-ticket requests enable offline cracking.,Detect anomalous TGS requests for service accounts.,48.5,D,UNGUARDED
+high,detection-program-1,acl_changes_monitored,ACL changes not monitored,"ACL abuse grants quiet, durable control.",Monitor privileged ACL and group changes.,48.5,D,UNGUARDED
+high,detection-program-1,asrep_roasting_detected,AS-REP roasting not detected,Pre-auth disabled accounts leak crackable material.,Detect AS-REP requests for such accounts.,48.5,D,UNGUARDED
+high,detection-program-2,delegation_abuse_checked,Delegation abuse not checked,Unconstrained delegation impersonates anyone.,Audit delegation settings and ticket use.,48.5,D,UNGUARDED
+high,detection-program-3,acl_changes_monitored,ACL changes not monitored,"ACL abuse grants quiet, durable control.",Monitor privileged ACL and group changes.,48.5,D,UNGUARDED
+high,detection-program-3,asrep_roasting_detected,AS-REP roasting not detected,Pre-auth disabled accounts leak crackable material.,Detect AS-REP requests for such accounts.,48.5,D,UNGUARDED
+medium,detection-program-1,tiering_enforced,Admin tiering not enforced,Flat admin access shortens every attack path.,Enforce tiered administration and PAWs.,48.5,D,UNGUARDED
+medium,detection-program-2,golden_ticket_signals,Golden-ticket signals absent,Forged tickets bypass normal authentication logs.,Correlate ticket lifetime and encryption anomalies.,48.5,D,UNGUARDED
+medium,detection-program-3,tiering_enforced,Admin tiering not enforced,Flat admin access shortens every attack path.,Enforce tiered administration and PAWs.,48.5,D,UNGUARDED
+low,detection-program-2,attack_paths_reviewed,Attack paths not reviewed,Unreviewed graphs hide shortest paths to DA.,Review AD attack paths quarterly with tooling.,48.5,D,UNGUARDED
